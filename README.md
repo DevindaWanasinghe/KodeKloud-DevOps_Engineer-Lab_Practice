@@ -459,6 +459,54 @@ Track your journey through the 100 Days of DevOps:
 ✨ **Regular Updates**: Continuously adding new content  
 
 ---
+## 🌐Practice on KodeKloud Platform
+
+This repository is based on hands-on labs from **KodeKloud**, an interactive learning platform for DevOps. To get the full practical experience and access to real lab environments, I highly recommend signing up for KodeKloud.
+
+###  Join KodeKloud for Real Practice
+
+[![KodeKloud](https://img.shields.io/badge/KodeKloud-Start_Learning-orange?style=for-the-badge&logo=data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAA4AAAAOCAYAAAAfSC3RAAAACXBIWXMAAAsTAAALEwEAmpwYAAAAAXNSR0IArs4c6QAAAARnQU1BAACxjwv8YQUAAADCSURBVHgBjZLBDcIwDEVtKROUCWCCsgHZgA3oBmUDYIMwQZmgTFA2KBvABGUCRPyqqpQQ0vulSM7z/bNjA4jIGMAMwBxABmAJYA3gCOACoAZwB3AHcAXwAHAD8ARwB/AGkANYATgBuAJ4ArgDeAO4AngCeAB4A3gBeAN4AXgDeAF4A3gBeAN4AXgDeP8FfwN4A/gC+AL4AvgC+AL4AvgC+AL4AvgC+AL4AvgC+AL4AvgC+AL4AvgC+AL4AvgC+AL4H/wHEfYfOxjqAAAAAElFTkSuQmCC)](https://engineer.kodekloud.com/signup?referral=68994f99edd0d92711ec2a01)
+
+**💻 Start your hands-on learning journey:**  
+👉 [https://engineer.kodekloud.com/signup?referral=68994f99edd0d92711ec2a01](https://engineer.kodekloud.com/signup?referral=68994f99edd0d92711ec2a01)
+
+### Why Practice on KodeKloud?
+
+- **Real Lab Environments**: Access to actual servers and cloud environments
+- **Hands-On Practice**: Learn by doing, not just reading
+- **Instant Validation**: Automatic checking of your solutions
+- **Structured Learning Paths**: Guided progression from beginner to advanced
+- **Certifications**: Earn certificates to showcase your skills
+- **Browser-Based**: No need to set up local environments
+- **Reset & Retry**: Practice as many times as you need
+
+### What You'll Get on KodeKloud
+
+| Technology | Practice Labs Available |
+|------------|------------------------|
+| 🐧 **Linux** | 50+ hands-on labs covering system administration |
+| 🐳 **Docker** | 40+ labs from basics to advanced containerization |
+| ☸️ **Kubernetes** | 60+ labs including CKA/CKAD exam prep |
+| 🔄 **Jenkins** | 20+ CI/CD pipeline labs |
+| 🔧 **Ansible** | 30+ automation and configuration labs |
+| 🏗️ **Terraform** | 25+ Infrastructure as Code labs |
+| ☁️ **AWS/Azure/GCP** | Cloud platform-specific labs |
+
+### 🎓 How This Repository Complements KodeKloud
+
+1. **KodeKloud**: Provides the interactive lab environment and exercises
+2. **This Repository**: Documents my solutions, explanations, and additional notes
+3. **Combined Approach**: Best of both worlds - practice + documentation
+
+### Getting Started with KodeKloud
+
+1. **Sign up** using the referral link above
+2. **Start with** the KodeKloud Engineer program (100 Days Challenge)
+3. **Follow along** with my notes and solutions in this repository
+4. **Practice** in the real lab environments
+5. **Document** your learnings and share back with the community
+
+---
 
 ## 📞 Connect With Me
 
