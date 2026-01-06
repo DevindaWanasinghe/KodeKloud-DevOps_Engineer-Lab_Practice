@@ -188,7 +188,7 @@ sudo chage -E -1 mark
 
 ### Option 3: Set Strong Password Non-Interactively
 ```bash
-echo 'mark:StrongP@ssw0rd!' | sudo chpasswd
+echo 'mark:StrongP@xxxx!' | sudo chpasswd {Test}
 ```
 
 ### Verify Changes
